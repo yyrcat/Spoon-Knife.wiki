@@ -1,3 +1,3 @@
 Welcome to the Spoon-Knife wiki!
-[[tom|tom.md]]
+[[tom.md|tom]]
 ![sniper](sniper-rifle-black.jpg)
