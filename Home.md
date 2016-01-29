@@ -1,3 +1,3 @@
 Welcome to the Spoon-Knife wiki!
 [[tom|tom.md]]
-![sniper](sniper-rifle-black.jpg)
+![sniper](http://animalpetdoctor.homestead.com/acat1.jpg)
